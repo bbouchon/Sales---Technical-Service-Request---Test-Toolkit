@@ -1,0 +1,26 @@
+# 00 - Project Overview
+
+## Project Identity
+
+**Project Name:** Bonita Process Integration Tests Template
+**Type:** Test Automation Template
+**Framework:** Bonita Test Toolkit 3.1.x
+**Build Tool:** Maven 3.8+
+**Language:** Java 17
+
+## Purpose
+
+This template provides a complete structure for writing integration tests for Bonita BPM processes.
+
+## Quick Start
+
+1. Add your `.bar` files to `src/test/resources/processes/`
+2. Create test classes extending `AbstractProcessTest`
+3. Run tests with `mvn clean verify`
+
+## Documentation
+
+See the other context files for detailed information:
+- `01-architecture.mdc` - Technical stack
+- `02-testing-guidelines.mdc` - Best practices
+- `03-bonita-specifics.mdc` - Bonita API usage

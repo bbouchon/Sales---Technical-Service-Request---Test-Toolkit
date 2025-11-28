@@ -1,0 +1,33 @@
+# 02 - Testing Guidelines
+
+## Naming
+
+- Test classes: `*IT.java`
+- Test methods: `should_[expected]_when_[condition]()`
+
+## Pattern
+
+Use AAA (Arrange-Act-Assert) or Given-When-Then:
+
+```java
+@Test
+void should_complete_when_valid_input() {
+    // ARRANGE
+    var process = deployProcess("Process--1.0.bar");
+    
+    // ACT
+    var instance = client.start(process)
+        .with("input", "value")
+        .execute();
+    
+    // ASSERT
+    assertThat(instance).isCompleted();
+}
+```
+
+## Best Practices
+
+- Extend `AbstractProcessTest`
+- Use AssertJ assertions
+- Clean up in `@AfterEach` or `@AfterAll`
+- Document with JavaDoc

@@ -1,0 +1,30 @@
+# 03 - Bonita Test Toolkit Specifics
+
+## Core API
+
+```java
+// Deploy
+ProcessDefinition process = client
+    .deploy(inputStream)
+    .toProcessDefinition();
+
+// Start
+ProcessInstance instance = client
+    .start(process)
+    .with("var", "value")
+    .execute();
+
+// Execute task
+client.waitForTask(instance, "TaskName")
+      .with("output", "result")
+      .execute();
+
+// Assert
+assertThat(instance)
+    .isCompleted()
+    .hasVariable("result", "expected");
+```
+
+## Documentation
+
+- [Official Docs](https://documentation.bonitasoft.com/test-toolkit/latest/)

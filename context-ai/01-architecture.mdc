@@ -1,0 +1,24 @@
+# 01 - Architecture & Technology Stack
+
+## Stack
+
+- **Java 17**
+- **Maven 3.8+**
+- **Bonita Test Toolkit 3.1.x**
+- **JUnit 5.10.0**
+- **AssertJ 3.24.2**
+
+## Communication
+
+Tests communicate with Bonita Runtime via HTTP/REST API:
+- Deploy processes
+- Start instances
+- Execute tasks
+- Query state
+- Assert results
+
+## Maven Profiles
+
+- **local**: localhost:8080/bonita (default)
+- **test**: test environment
+- **ci**: CI/CD environment
